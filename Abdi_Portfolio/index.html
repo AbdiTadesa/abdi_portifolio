@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Abdi Tadese - Developer, Computer Science student and aspiring full-stack developer."
+    />
+    <meta name="author" content="Abdi Tadese" />
+
+    <title>Abdi Tadese | Developer</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVIGATION -->
+    <header>
+      <nav class="navbar">
+        <a href="#home" class="logo">ABDI<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-button">Let's Talk</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HOME SECTION -->
+      <section id="home" class="hero section-container">
+        <div class="hero-content">
+          <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+          <h1>Hi, I'm <span>Abdi Tadese</span></h1>
+
+          <h2>Aspiring Software Developer & Computer Science Student</h2>
+
+          <p class="hero-description">
+            I am a passionate developer and Computer Science student at Ambo
+            University. I enjoy turning ideas into practical digital solutions
+            through programming. My interests include web development,
+            AI-powered applications, and mobile technologies. I am always
+            learning and building to improve my skills.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="primary-btn"> Explore My Work </a>
+
+            <!-- DOWNLOAD CV BUTTON -->
+            <a
+              href="documents/Abdi_Tadese_Professional_CV.pdf"
+              class="secondary-btn"
+              download
+            >
+              Download CV
+            </a>
+
+            <a href="#contact" class="secondary-btn"> Contact Me </a>
+          </div>
+
+          <div class="social-links">
+            <a
+              href="https://github.com/AbdiTadesa"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/abdi-tadesa-30862139b"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+
+            <a
+              href="https://t.me/Ibelongs_tojesus"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Telegram
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="image-frame">
+            <img src="image/abdi.jpg" alt="Portrait of Abdi Tadese" />
+          </div>
+
+          <div class="image-decoration"></div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="section-container section">
+        <p class="section-label">GET TO KNOW ME</p>
+
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+          <p>
+            My name is Abdi Tadese. I am a third-year Computer Science student
+            at Ambo University, Ethiopia.
+          </p>
+
+          <p>
+            I enjoy programming and creating practical digital solutions. My
+            interests include web development, AI-powered applications and
+            mobile app development.
+          </p>
+
+          <p>
+            I am continuously learning, improving my technical abilities and
+            working toward becoming a skilled software developer.
+          </p>
+
+          <div class="education-card">
+            <h3>Education</h3>
+
+            <p>Ambo University</p>
+            <p>BSc in Computer Science</p>
+            <p>Third-Year Student</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="section-container section">
+        <p class="section-label">WHAT I CAN DO</p>
+
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Web structure and semantic markup.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Responsive layouts and web styling.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Interactive website development.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Python</h3>
+            <p>Programming and problem solving.</p>
+          </div>
+        </div>
+
+        <div class="learning-card">
+          <h3>Currently Learning</h3>
+
+          <p>AI-Powered Full-Stack Development</p>
+          <p>Mobile App Full-Stack Development</p>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="section-container section">
+        <p class="section-label">MY WORK</p>
+
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+
+        <p class="contact-description">
+          Explore my projects and click on each one to discover more.
+        </p>
+
+        <!-- ONE MAIN PROJECT BUTTON -->
+        <details class="all-projects">
+          <summary class="projects-button">
+            <span class="projects-button-text">
+              <span class="folder-icon">📁</span>
+              Explore All Projects
+            </span>
+
+            <span class="button-arrow">＋</span>
+          </summary>
+
+          <!-- PROJECT LIST -->
+          <div class="projects-dropdown">
+            <!-- PROJECT 1 -->
+            <details class="project-item">
+              <summary>
+                <span class="project-number">01</span>
+                <span class="project-name">Nova Scheduler</span>
+                <span class="project-status">GitHub</span>
+              </summary>
+
+              <div class="project-details">
+                <h3>Nova Scheduler</h3>
+
+                <p>
+                  A scheduling project designed to help users organize tasks and
+                  manage their daily activities.
+                </p>
+
+                <p><strong>Category:</strong> Personal Project</p>
+
+                <a
+                  href="https://github.com/AbdiTadesa/nova-scheduler"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on GitHub →
+                </a>
+              </div>
+            </details>
+
+            <!-- PROJECT 2 -->
+            <details class="project-item">
+              <summary>
+                <span class="project-number">02</span>
+                <span class="project-name">Premium</span>
+                <span class="project-status">GitHub</span>
+              </summary>
+
+              <div class="project-details">
+                <h3>Premium</h3>
+
+                <p>
+                  A personal development project demonstrating my programming
+                  and web development interests.
+                </p>
+
+                <p><strong>Category:</strong> Personal Project</p>
+
+                <a
+                  href="https://github.com/AbdiTadesa/Premium"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on GitHub →
+                </a>
+              </div>
+            </details>
+
+            <!-- PROJECT 3 -->
+            <details class="project-item">
+              <summary>
+                <span class="project-number">03</span>
+                <span class="project-name">Portfolio Website</span>
+                <span class="project-status">GitHub</span>
+              </summary>
+
+              <div class="project-details">
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                  My personal website showcasing my background, education,
+                  technical skills and development journey.
+                </p>
+
+                <p>
+                  <strong>Technologies:</strong>
+                  HTML, CSS, JavaScript
+                </p>
+
+                <a
+                  href="https://github.com/AbdiTadesa/Abdi-Tadesa-portfolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on GitHub →
+                </a>
+              </div>
+            </details>
+
+            <!-- PROJECT 4 -->
+            <details class="project-item">
+              <summary>
+                <span class="project-number">04</span>
+                <span class="project-name">Soft Hugs</span>
+                <span class="project-status">GitHub</span>
+              </summary>
+
+              <div class="project-details">
+                <h3>Soft Hugs</h3>
+
+                <p>
+                  A web development project demonstrating my interest in
+                  building practical digital experiences.
+                </p>
+
+                <p><strong>Category:</strong> Personal Project</p>
+
+                <a
+                  href="https://github.com/AbdiTadesa/soft-hugs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on GitHub →
+                </a>
+              </div>
+            </details>
+
+            <!-- PROJECT 5 -->
+            <details class="project-item">
+              <summary>
+                <span class="project-number">05</span>
+                <span class="project-name">College Management System</span>
+                <span class="project-status ongoing">Ongoing</span>
+              </summary>
+
+              <div class="project-details">
+                <h3>College Management System</h3>
+
+                <p>
+                  An ongoing web-based college management system designed to
+                  manage students, teachers, courses and academic records.
+                </p>
+
+                <p>
+                  <strong>Technologies:</strong>
+                  PHP, MySQL, HTML, CSS
+                </p>
+
+                <p>
+                  <strong>Status:</strong>
+                  Currently in development.
+                </p>
+              </div>
+            </details>
+
+            <!-- PROJECT 6 -->
+            <details class="project-item">
+              <summary>
+                <span class="project-number">06</span>
+                <span class="project-name">MyChato</span>
+                <span class="project-status ongoing">Ongoing</span>
+              </summary>
+
+              <div class="project-details">
+                <h3>MyChato</h3>
+
+                <p>
+                  An ongoing chat application focused on private communication
+                  and group conversations.
+                </p>
+
+                <p>
+                  <strong>Planned Features:</strong>
+                  Private chat, group chat and online/offline modes.
+                </p>
+
+                <p>
+                  <strong>Status:</strong>
+                  Currently in development.
+                </p>
+              </div>
+            </details>
+          </div>
+        </details>
+      </section>
+
+      <!-- VISION SECTION -->
+      <section class="section-container section journey">
+        <p class="section-label">MY DIRECTION</p>
+
+        <h2 class="section-title">My <span>Vision</span></h2>
+
+        <p>
+          My goal is to become a professional software developer who creates
+          useful, innovative and impactful digital products that solve
+          real-world problems.
+        </p>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section-container section">
+        <p class="section-label">GET IN TOUCH</p>
+
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+
+        <p class="contact-description">
+          Have a project, opportunity or idea? Feel free to contact me.
+        </p>
+
+        <div class="contact-details">
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:abditadesa437@gmail.com">
+              abditadesa437@gmail.com
+            </a>
+          </p>
+
+          <p>
+            <strong>Phone:</strong>
+            <a href="tel:+251925864420"> +251925864420 </a>
+          </p>
+
+          <p>
+            <strong>LinkedIn:</strong>
+            <a
+              href="https://www.linkedin.com/in/abdi-tadesa-30862139b"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              My LinkedIn Profile
+            </a>
+          </p>
+
+          <p>
+            <strong>GitHub:</strong>
+            <a
+              href="https://github.com/AbdiTadesa"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              My GitHub Profile
+            </a>
+          </p>
+
+          <p>
+            <strong>Telegram:</strong>
+            <a
+              href="https://t.me/Ibelongs_tojesus"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              @Ibelongs_tojesus
+            </a>
+          </p>
+        </div>
+
+        <a
+          href="mailto:abditadesa437@gmail.com"
+          class="primary-btn contact-btn"
+        >
+          Send Me an Email
+        </a>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Abdi Tadese. All Rights Reserved.</p>
+
+      <p>Designed & Developed with Passion.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+  </body>
+</html>
